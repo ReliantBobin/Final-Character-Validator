@@ -1,0 +1,14 @@
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.AssemblyInfoInputs.cache
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.AssemblyInfo.cs
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.csproj.CoreCompileInputs.cache
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\bin\Debug\net8.0\Character-Validator.exe
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\bin\Debug\net8.0\Character-Validator.deps.json
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\bin\Debug\net8.0\Character-Validator.runtimeconfig.json
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\bin\Debug\net8.0\Character-Validator.dll
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\bin\Debug\net8.0\Character-Validator.pdb
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.dll
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\refint\Character-Validator.dll
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.pdb
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\Character-Validator.genruntimeconfig.cache
+C:\Users\1619591\source\repos\Character-Validator\Character-Validator\obj\Debug\net8.0\ref\Character-Validator.dll
